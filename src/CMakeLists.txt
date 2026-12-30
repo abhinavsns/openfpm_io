@@ -31,7 +31,6 @@ else()
 		ObjReader/ObjReader_unit_test.cpp
 		CSVReader/tests/CSVReader_unit_test.cpp)
 
-	set_property(TARGET io PROPERTY CUDA_ARCHITECTURES OFF)
 endif()
 
 add_dependencies(io ofpmmemory)
